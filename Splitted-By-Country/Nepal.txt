@@ -1,4 +1,1 @@
-hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.31:443/?sni=netherlands.b240i4.apruxdomain.site#@V2rayNPVTConfig
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0#@V2rayNPVTConfig
-trojan://2825c5db-45a2-4ee1-a6d7-122ab188e6f8@84.32.185.8:20455?alpn=h2&serviceName=vpn-status&sni=w-mebel.pro&type=grpc#@V2rayNPVTConfig
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#@V2rayNPVTConfig
+vmess://eyJ2IjoiMiIsInBzIjoi5pyq55+lNDYiLCJhZGQiOiJzZy10cmFuc2l0LTMubmVidWxhY2xvdWQud2luIiwicG9ydCI6IjMwMzMwIiwiaWQiOiJkZmE5Zjg3NS0zODA1LTQ5ZDktODYzNi00NmI2ODk5YmUyNGUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0Ijoic2ctdHJhbnNpdC0zLm5lYnVsYWNsb3VkLndpbiIsInBhdGgiOiIvY2EvZ2V0RGF0YSIsInRscyI6InRscyIsInNuaSI6InNnLXRyYW5zaXQtMy5uZWJ1bGFjbG91ZC53aW4iLCJ0ZXN0X25hbWUiOiI0NiJ9
