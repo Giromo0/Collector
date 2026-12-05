@@ -1,11 +1,3 @@
 vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC2%7C%40ripaojiedian
-vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC4%7C%40ripaojiedian
-vless://62fe4c8e-2620-478c-9c39-3d4e12848ff4@172.235.32.253:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E7%BE%8E%E5%9B%BD3%7C%40ripaojiedian
-vless://d1c0feb6-2823-40cd-a86c-e3ed55e73ff2@106.52.219.230:20000?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%A6%99%E6%B8%AF%7C%40ripaojiedian
-vless://6495846c-991c-4e99-a555-da4f06599c4b@103.234.53.85:443?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%A6%99%E6%B8%AF1%7C%40ripaojiedian
 vless://777a3ec8-ace1-4bc2-a904-f1151718a2f9@143.203.81.123:443?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E7%BE%8E%E5%9B%BD2%7C%40ripaojiedian
-hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?insecure=1&sni=cn2.jp.fastline0927.com#%E6%97%A5%E6%9C%AC1%7C%40ripaojiedian
-vless://35c12d8c-1bcd-48b1-a0fa-fa49e2bea388@156.59.254.122:443?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E6%96%B0%E5%8A%A0%E5%9D%A1%7C%40ripaojiedian
-vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?&security=reality&flow=xtls-rprx-vision&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&sid=5524f861c3b5d537&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=sky1.tw.fastline0927.com&path=%2F#%E5%8F%B0%E6%B9%BE5%7C%40ripaojiedian
-vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?&security=reality&pbk=_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8&sid=536d7739&fp=chrome&sni=itunes.apple.com&type=ws&headerType=none&host=itunes.apple.com&path=%2Fws#%E6%97%A5%E6%9C%AC2%7C%40ripaojiedian
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443?&security=reality&flow=xtls-rprx-vision&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394&fp=chrome&sni=erp.earsheen.com&type=tcp&headerType=none&host=kd1.kr.fastline0927.com&path=%2F#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
+hysteria2://RZFRJEdyQQ3JKgYhzhXjhuX1@143.203.81.124:443?insecure=1&sni=us1.fastline0927.com#%E7%BE%8E%E5%9B%BD%7C%40ripaojiedian
