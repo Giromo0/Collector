@@ -1,29 +1,34 @@
-vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&amp;allowInsecure=0&amp;encryption=none&amp;type=tcp&amp;sni=swdist.apple.com&amp;sid=232c6f7b520b89&amp;fp=ios&amp;pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&amp;spx=/WrlEujUojrpP7Bk&amp;headerType=none#Japan+AWS
 vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC4%7C%40ripaojiedian
-vless://62fe4c8e-2620-478c-9c39-3d4e12848ff4@172.235.32.253:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E7%BE%8E%E5%9B%BD3%7C%40ripaojiedian
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top#%E5%8F%B0%E6%B9%BE1%7C%40ripaojiedian
 vless://3c17ead6-201a-4fba-8246-6327b911a1be@172.235.51.71:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E7%BE%8E%E5%9B%BD%7C%40ripaojiedian
-vless://e999db7a-1b17-4da6-bc37-c9fa24af2e93@104.26.6.89:8443?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&host=YjF03nNq0B.sOlEnTrAa.InFo&fp=chrome&type=ws&sni=YjF03nNq0B.sOlEnTrAa.InFo#%F0%9F%87%AB%F0%9F%87%B7%F0%9F%97%BC%20Paris
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.19.82.57:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#162.19.82.57%3A52014
-vless://5b422ca3-79c1-489e-bf54-f9cfa937749d@31.59.169.9:8443?&security=reality&flow=xtls-rprx-vision&pbk=5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8&sid=7f3a9c1e5b8d2460&fp=chrome&sni=de1.seliora.ru&type=tcp&headerType=none&path=%2F#31.59.169.9%3A8443
-vless://92a188aa-2e86-4557-bd30-b2079a70f824@94.103.168.210:2087?&security=tls&fp=chrome&sni=yutrtgb.localip.ir&type=tcp&headerType=none&path=%2F#94.103.168.210%3A2087
+vless://21117a67-21c2-4e2a-ba8f-bc49e23b0ae8@172.236.241.130:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E7%BE%8E%E5%9B%BD2%7C%40ripaojiedian
+vless://10bdeec5-e1b6-4a31-9e03-2061b8268317@107.149.188.175:443?allowInsecure=1&sni=www.17173.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E6%96%B0%E5%8A%A0%E5%9D%A1%7C%40ripaojiedian
+vless://239ae7ba-9151-49c4-adc8-db3176cf54c6@107.149.126.16:443?allowInsecure=1&sni=www.17173.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
+vless://62fe4c8e-2620-478c-9c39-3d4e12848ff4@172.235.32.253:443?&security=reality&pbk=r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA&sid=ac184496&fp=chrome&sni=itunes.apple.com&type=ws&headerType=none&host=itunes.apple.com&path=%2Fws#%E7%BE%8E%E5%9B%BD3%7C%40ripaojiedian%203
 vless://3c17ead6-201a-4fba-8246-6327b911a1be@172.235.51.71:443?&security=reality&pbk=rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8&sid=4bf84b30&fp=chrome&sni=itunes.apple.com&type=ws&headerType=none&host=itunes.apple.com&path=%2Fws#%E7%BE%8E%E5%9B%BD%7C%40ripaojiedian%203
-vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?&security=reality&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&sid=772bef67&fp=chrome&sni=itunes.apple.com&type=ws&headerType=none&host=itunes.apple.com&path=%2Fws#%E6%97%A5%E6%9C%AC4%7C%40ripaojiedian%203
-vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?&security=reality&pbk=HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ&sid=04bc2d25&fp=chrome&sni=itunes.apple.com&type=ws&headerType=none&host=itunes.apple.com&path=%2Fws#%E6%97%A5%E6%9C%AC%7C%40ripaojiedian%203
-trojan://8r<[9'l6hAO#8ZQi@172.64.149.54:2096?path=/tr&security=tls&insecure=0&host=Koma-YT.PAGeS.Dev&type=ws&allowInsecure=0&sni=Koma-YT.PAGeS.Dev#‌
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@pass_net 3
+vless://3bab6a50-6e9e-49b7-b3cb-35a8b698c99e@139.162.91.209:443?&security=reality&pbk=BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c&sid=83fcd6d1&fp=chrome&sni=itunes.apple.com&type=ws&headerType=none&host=itunes.apple.com&path=%2Fws#%E6%97%A5%E6%9C%AC5%7C%40ripaojiedian%203
 trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@pass_net 4
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 4
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 5
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@pass_net 3
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@pass_net 4
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 5
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 2
+trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 2
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 4
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 5
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@Nexus_Panell چنل تلگرام
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#@pass_net 5
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#@pass_net 5
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@pass_net 4
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?sni=static.anmbl.com&security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&headerType=none&type=tcp&host=&fp=chrome#@pass_net 5
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 5
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 1
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 3
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 4
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 5
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#@pass_net 5
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#@pass_net 5
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#@pass_net 5
-trojan://xhl549341@104.18.43.174:443?security=tls&alpn=h3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=tro.baiyi.cloudns.org#@pass_net 3
-vmess://eyJhZGQiOiI4Mi4xNTMuNjIuNjkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiQE5leHVzX1BhbmVsbCDahtmG2YQg2KrZhNqv2LHYp9mFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQE5leHVzX1BhbmVsbCDahtmG2YQg2KrZhNqv2LHYp9mFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#@pass_net 1
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#@pass_net 5
+vmess://eyJhZGQiOiI0NS44Ni41MS42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBOZXh1c19QYW5lbGwg2obZhtmEINiq2YTar9ix2KfZhSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
+vmess://eyJhZGQiOiI5NS4xNTUuMTMxLjExNCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJATmV4dXNfUGFuZWxsINqG2YbZhCDYqtmE2q/Ysdin2YUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vmess://eyJhZGQiOiIxODUuMjMwLjIzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQE5leHVzX1BhbmVsbCDahtmG2YQg2KrZhNqv2LHYp9mFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&amp;allowInsecure=0&amp;encryption=none&amp;type=tcp&amp;sni=swdist.apple.com&amp;sid=232c6f7b520b89&amp;fp=ios&amp;pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&amp;spx=/WrlEujUojrpP7Bk&amp;headerType=none#Japan+AWS
+trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=www.nintendogames.net#Japan%20NTT%20Pc
