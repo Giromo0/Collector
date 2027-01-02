@@ -1,9 +1,8 @@
-vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?sni=www.ubuntu.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B8%F0%9F%87%A6%20SA_259%20%231
-vless://4bd2c22f-2efe-44ac-98b8-7e9ff7ba83b7@103.21.244.171:8443?sni=la.510330.xyz&type=ws&host=la.510330.xyz&path=/la51666fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%231
-vless://ecf027e7-32c3-4f86-8c09-8db9a4380d54@areal6.greewebservices.ir:6465?sni=play.googleapis.com&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%2311
-hysteria2://9180a5d0c6d210deafd3@198.44.19.125:8444?insecure=1&sni=198-44-19-125.sslip.io&obfs=salamander&obfs-password=f8ceea3b22c936043d4e#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%2017
-vless://a28bb68e-eb8b-41b1-b6c8-5deaf2990752@216.36.104.172:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%2313
-hysteria2://35a9ecb40902c0046d5e3288fdd209a6@64.83.31.233:8443?insecure=1&sni=64.83.31.233#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%2316
 vless://e4824193-4f54-453b-d037-88368e85ef0e@45.82.251.180:8880?mode=gun&security=none&encryption=none&type=grpc#%F0%9F%87%BA%F0%9F%87%B8%20USA%20II%20%23%D0%BC%D1%8F_%CE%B1%CA%9F%CF%83%D0%BF%CE%B5
+vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?sni=www.ubuntu.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B8%F0%9F%87%A6%20SA_259%20%231
+hysteria2://35a9ecb40902c0046d5e3288fdd209a6@64.83.31.233:8443?insecure=1&sni=64.83.31.233#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%2316
+hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@yukari.leeinx.com:443?insecure=1&sni=yukari.leeinx.com&obfs=salamander&obfs-password=salamander#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%2315
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.53:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.explorecreativejobsandenhanceyourcareerportfolio.com#@VPsave
 vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=/hag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws&sni=aisplay.ais.co.th#V2raySamanbot
+vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJWMnJheVNhbWFuYm90ICIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 vmess://eyJhZGQiOiJmcmVlLmVydGViYXRnb29zdGFyLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImM5ZWFiNDM5LTUzYmYtNDZlNC1iYTU4LWZjMzY4YWUxZWU4YyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJmcmVlLWZyZWUgQGVoc2F3bjgiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
